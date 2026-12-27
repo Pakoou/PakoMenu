@@ -1,0 +1,14 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "pakoou.pakomenu",
+	"name": "PakoMenu",
+	"developer": "Pakoou",
+	"description": "Mod Menu completo estilo QOLMod para Geometry Dash.",
+	"resources": {
+		"sprites": []
+	}
+}
